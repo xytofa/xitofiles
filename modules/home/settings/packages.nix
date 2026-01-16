@@ -5,28 +5,37 @@
     packages = with pkgs; [
       home-manager
 
+      libreoffice-fresh
+
       # Editors/CLI
       micro
       wl-clipboard
       fastfetch
       ffmpeg
-      lf
 
       # Browsers/Media
       firefox
+
+      spotify-player
       vlc
 
       # Gaming
-      steam
       vesktop
+      steam
       protontricks
-      mangohud
-      gamemode
-      prismlauncher
 
       # Fonts
-      nerd-fonts.jetbrains-mono
       nerd-fonts.fira-mono
+      nerd-fonts.fira-code
+
+      minigalaxy
+
+      simplescreenrecorder
     ];
+  };
+
+  programs = {
+    lf.enable = true;
+    mangohud.enable = true;
   };
 }
